@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Amesio.Sdk</RootNamespace>
+    <PackageId>Amesio.Sdk</PackageId>
+    <Version>1.0.8</Version>
+    <Authors>Amesio</Authors>
+    <Description>C# SDK for the Amesio API</Description>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://amesio.com/business/docs/sdks/csharp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/amesio/amesio-csharp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <!--
+    No package references: System.Net.Http.Json and System.Text.Json ship in the
+    shared framework. The System.Net.Http.Json 8.0.0 package pinned
+    System.Text.Json 8.0.0 (CVE-2024-30105, CVE-2024-43485) into every consumer
+    (review DEPX-6).
+  -->
+
+</Project>
